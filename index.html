@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nomina — Créez, Nommez, Racontez</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header>
+        <img src="assets/logo.svg" alt="Logo Nomina" class="logo">
+        <nav>
+            <a href="#presentation">Présentation</a>
+            <a href="#features">Fonctionnalités</a>
+            <a href="#api">API</a>
+            <a href="#branding">Branding</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Nomina</h1>
+        <p class="slogan">Créez, Nommez, Racontez</p>
+        <a href="#api" class="btn-primary">Essayez l’API</a>
+    </section>
+
+    <!-- Présentation -->
+    <section id="presentation">
+        <h2>Présentation</h2>
+        <p>Nomina est une API qui génère des noms et des mini-histoires pour personnages, lieux, objets ou créatures. Idéal pour développeurs, auteurs et créateurs à la recherche d’inspiration rapide et narrative.</p>
+    </section>
+
+    <!-- Utilisateurs cibles -->
+    <section id="users">
+        <h2>Utilisateurs cibles</h2>
+        <ul>
+            <li>Développeurs (jeux, applis, chatbots)</li>
+            <li>Auteurs et écrivains</li>
+            <li>Maîtres de jeu et joueurs de RPG</li>
+            <li>Créateurs de contenu</li>
+            <li>Entrepreneurs et marketeurs</li>
+            <li>Chercheurs et enseignants</li>
+        </ul>
+    </section>
+
+    <!-- Fonctionnalités -->
+    <section id="features">
+        <h2>Fonctionnalités principales</h2>
+        <ul>
+            <li>Génération de noms : aléatoire ou thématique</li>
+            <li>Personnalisation : genre, culture, longueur, type</li>
+            <li>Mini-histoires / biographies associées</li>
+            <li>Endpoints REST simples avec réponses JSON</li>
+            <li>Base locale SQLite ou MongoDB</li>
+        </ul>
+    </section>
+
+    <!-- Documentation API -->
+    <section id="api">
+        <h2>Documentation API</h2>
+
+        <div class="api-block">
+            <h3>POST /generate-name</h3>
+            <p>Génère un nom de personne ou créature avec mini-histoire optionnelle.</p>
+            <button class="accordion">Exemple JSON</button>
+            <div class="panel">
+<pre><code>{ "genre": "F", "culture": "Nordique", "theme": "Fantasy", "with_story": true }</code></pre>
+<pre><code>{ "name": "Astridr", "story": "Née sous les aurores boréales, Astridr est destinée à devenir une grande guerrière des terres du Nord." }</code></pre>
+            </div>
+        </div>
+
+        <div class="api-block">
+            <h3>POST /generate-place</h3>
+            <p>Génère un nom et une description pour un lieu.</p>
+            <button class="accordion">Exemple JSON</button>
+            <div class="panel">
+<pre><code>{ "type": "ville", "theme": "Futuriste" }</code></pre>
+<pre><code>{ "name": "Neotropolis", "description": "Capitale technologique où l'humain et la machine vivent en harmonie." }</code></pre>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design & Branding -->
+    <section id="branding">
+        <h2>Design & Branding</h2>
+        <p>Palette : bleu nuit #0f1724, turquoise #36c6c6, blanc cassé #f7f7f7</p>
+        <p>Typographie : Montserrat (titres), Lora (textes)</p>
+        <p>Slogans courts : "Créez, Nommez, Racontez", "L’art du nom, la magie du récit"</p>
+    </section>
+
+    <!-- Déploiement -->
+    <section id="deployment">
+        <h2>Déploiement</h2>
+        <p>Local : <code>uvicorn main:app --reload --host 0.0.0.0 --port 8000</code></p>
+        <p>Render / Railway : connectez votre repo GitHub et configurez build/run commands.</p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact & Contribution</h2>
+        <p>Email : <a href="mailto:contact@nomina.example">contact@nomina.example</a></p>
+        <p>Contributions : créez une issue ou PR sur le dépôt GitHub</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Nomina. Tous droits réservés. Licence MIT.</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
