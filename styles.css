@@ -5,7 +5,7 @@ a { color: #36c6c6; text-decoration: none; }
 h1, h2, h3 { font-family: 'Montserrat', sans-serif; color: #36c6c6; }
 header { display: flex; justify-content: space-between; align-items: center; padding: 20px; background-color: #1b2430; position: sticky; top: 0; z-index: 1000; }
 header nav a { margin-left: 15px; }
-.logo { width: 120px; height: auto; }
+.logo { width: 150px; height: auto; }
 .hero { text-align: center; padding: 80px 20px; }
 .hero .slogan { font-size: 1.5rem; margin: 20px 0; }
 .btn-primary { padding: 10px 20px; background-color: #36c6c6; color: #0f1724; border-radius: 5px; font-weight: bold; }
